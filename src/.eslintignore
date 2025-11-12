@@ -1,0 +1,14 @@
+# 打包产物目录
+dist/
+# 依赖目录
+node_modules/
+# 缓存目录
+.node_modules/
+.cache/
+# 日志和临时文件
+logs/
+tmp/
+# 配置文件
+vue.config.js
+babel.config.js
+.eslintrc.js
